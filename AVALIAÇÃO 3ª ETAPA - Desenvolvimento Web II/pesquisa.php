@@ -14,7 +14,7 @@ if (isset($_POST['toggle_follow'])) {
     $userModel->toggleSeguir($meuId, $_POST['target_id']);
 }
 
-// Busca
+
 $termo = $_GET['q'] ?? '';
 if ($termo) {
     $resultados = $userModel->buscar($termo, $meuId);
@@ -70,4 +70,5 @@ if ($termo) {
         </div>
     </main>
 </body>
+
 </html>
