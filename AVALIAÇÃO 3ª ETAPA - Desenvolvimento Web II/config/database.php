@@ -1,9 +1,9 @@
 <?php
 
-$host = 'localhost';
-$db   = 'rede';
-$user = 'root';
-$pass = '';
+$host = 'sql305.infinityfree.com';
+$db   = 'if0_40232940_rede';
+$user = 'if0_40232940';
+$pass = 'tmwYUlXzh68';
 $charset = 'utf8mb4';
 
 $dsn = "mysql:host=$host;dbname=$db;charset=$charset";
